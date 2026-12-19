@@ -43,6 +43,10 @@ clearstock-mern/
 │       └── pages/                  # Login, Register, ShopDashboard, BuyerFeed, MyOrders
 └── screenshots/                    # End-to-end walkthrough screenshots
 
+
+
+
+
 Setup and Installation Instructions
 Prerequisites
 Node.js (v18 or higher)
