@@ -43,6 +43,18 @@ clearstock-mern/
 │       └── pages/                  # Login, Register, ShopDashboard, BuyerFeed, MyOrders
 └── screenshots/                    # End-to-end walkthrough screenshots
 
+## 5. Setup and Installation Instructions
+
+### Prerequisites
+- Node.js (v18 or higher)
+- npm (comes with Node.js)
+- MongoDB Atlas account (or local MongoDB instance)
+
+### 1. Clone the repository
+```bash
+git clone [https://github.com/shivabalaji353/clearstock-mern.git](https://github.com/shivabalaji353/clearstock-mern.git)
+cd clearstock-mern
+
 
 
 
