@@ -19,6 +19,32 @@ Local retail stores frequently lose revenue and generate unnecessary waste from 
   - Request specific quantities of available products.
   - Track order statuses, view generated QR codes, and simulate payment (`Pay Now (Demo)`).
 - **Validations & Error Handling:** Input validations, centralized Express error handling middleware, JWT auth protection, and clear frontend feedback banners.
+  
+### AI Development Experience (Code0)
+
+During the ClearStock project, I installed and set up the **Code0 (CodeZero AI IDE)** VS Code extension (`frigga.code0`) to assist with repository exploration, code review, and workflow planning. After signing in with Frigga inside VS Code, I opened the `clearstock-mern` workspace in CodeZero to map the project structure and prepare targeted prompts for backend validation, frontend state handling, and end-to-end testing. All architectural decisions, code changes, and workflow tests were independently reviewed and verified by running the application locally against MongoDB Atlas.
+
+## Specific Tasks Using Code0
+
+1. **Repository Setup & Codebase Exploration:**
+   - *How Code0 helped:* Configured the `clearstock-mern` repository inside the CodeZero AI IDE workspace to organize and inspect the full-stack MERN structure (`frontend/src`, `backend/routes`, `backend/controllers`, and `backend/models`).
+   - *Independent verification:* Manually cross-checked each folder, route file, and Axios API endpoint in VS Code.
+   - *Outcome:* Confirmed a clean separation between React UI components, Express APIs, and Mongoose schemas.
+
+2. **Backend API Validation & Error Handling Review:**
+   - *How Code0 helped:* Guided targeted review checks on `productController.js` and `orderController.js` to look for edge cases such as invalid quantities, pricing checks, and missing fields.
+   - *Independent verification:* Tested API responses locally during product listing, order requests, and pickup verification.
+   - *Outcome:* Confirmed that invalid requests are handled cleanly and database updates stay consistent.
+
+3. **Frontend Component & Workflow Review:**
+   - *How Code0 helped:* Supported review of the main React pages (`ShopDashboard.jsx`, `BuyerFeed.jsx`, and `MyOrders.jsx`) focusing on state updates, user feedback banners, and order status transitions.
+   - *Independent verification:* Tested the full Shop Owner and Buyer workflows directly in the browser (creating a shop profile, listing `Paneer`, requesting stock, accepting orders, simulating demo payment, and verifying the QR token `CS-...`).
+   - *Outcome:* Verified smooth UI updates across every stage from `PENDING` to `ACCEPTED`, `PAID`, and `COMPLETED`.
+
+4. **End-to-End Test Planning & Documentation:**
+   - *How Code0 helped:* Helped structure a clear end-to-end test checklist covering authentication, stock listing, buyer filtering, order management, demo payment, and QR-verified pickup.
+   - *Independent verification:* Executed each step manually in the browser and captured screenshots to document the working flow in this README.
+   - *Outcome:* Produced a complete, reproducible testing and documentation guide for the repository.
 
 ## Technologies Used
 
@@ -71,3 +97,5 @@ Bash
 cd frontend
 npm run dev
 The frontend runs on http://localhost:5173. Open this URL in your browser to use ClearStock.
+
+
